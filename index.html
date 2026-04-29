@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jibisha | Data Analyst Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    transition: 0.4s;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #111;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px;
+}
+
+/* PROJECT CARDS */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* SKILL BAR */
+.bar {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.fill {
+    height: 15px;
+    background: green;
+    width: 0;
+    animation: load 2s forwards;
+}
+
+@keyframes load {
+    to { width: 80%; }
+}
+
+/* BUTTON */
+button {
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    background: black;
+    color: white;
+}
+
+/* DARK MODE */
+.dark {
+    background: #111;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div>Jibisha Portfolio</div>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section id="home">
+<h1>Hello, I'm Jibisha</h1>
+<p>Aspiring Data Analyst</p>
+<button onclick="toggleDark()">Toggle Dark Mode</button>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am Jibisha K, an aspiring Data Analyst with a strong interest in data-driven problem solving and real-world data applications.
+
+I am passionate about understanding how data can be used to discover patterns, generate insights, and support better decision-making. My focus is on building strong skills in data analytics, machine learning, and data visualization through continuous learning and hands-on projects.
+
+I enjoy working on practical datasets and improving my ability to clean, analyze, and present data in a meaningful way. My goal is to grow into a skilled Data Analyst and contribute to impactful data-driven solutions.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="card">
+<h3>Programming</h3>
+<p>Python</p>
+<p>SQL</p>
+<p>C</p>
+</div>
+
+<div class="card">
+<h3>Data Analysis</h3>
+<p>Pandas</p>
+<p>NumPy</p>
+<p>Power BI</p>
+<p>Excel</p>
+</div>
+
+<div class="card">
+<h3>Machine Learning</h3>
+<p>Scikit-learn</p>
+<p>Classification</p>
+<p>Preprocessing</p>
+<p>Model Evaluation</p>
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Zara Sales Performance Analysis</h3>
+<p><b>Tool:</b> Power BI</p>
+<p><b>Outcome:</b> Identified top products and sales trends.</p>
+</div>
+<div class="card">
+<h3>NYC Airbnb Analysis</h3>
+<p><b>Tool:</b> Power BI</p>
+<p><b>Problem:</b> Analyze pricing patterns and customer booking behavior.</p>
+<p><b>Outcome:</b> Found location-based pricing trends and customer insights.</p>
+</div>
+
+<div class="card">
+<h3>Banking Analysis Dashboard</h3>
+<p><b>Tool:</b> Power BI</p>
+<p><b>Problem:</b> Understand customer banking behavior and business performance.</p>
+<p><b>Outcome:</b> Improved business insights for better decision-making.</p>
+</div>
+
+</section>
+<!-- BLOG -->
+<section id="blog">
+<h2>Blog / Learning</h2>
+
+<div class="card">
+<h3>How K-Means Clustering Works Intuitively</h3>
+<p>
+K-Means is an unsupervised learning algorithm used to group similar data points.
+It divides data into K clusters and keeps updating cluster centers until stable.
+</p>
+<p><b>Key Learning:</b> Helps in customer segmentation and pattern discovery.</p>
+</div>
+
+<div class="card">
+<h3>What I Learned from My First Machine Learning Project</h3>
+<p>
+My first ML project taught me that data cleaning is more important than the model itself.
+Handling missing values and preparing features improves accuracy.
+</p>
+<p><b>Key Learning:</b> Data preprocessing is the most important step in ML.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: Jibishak105@gmail.com</p>
+<p>
+LinkedIn:  
+<a href="https://www.linkedin.com/in/jibisha-k-b0a233404" target="_blank">
+View My LinkedIn Profile
+</a>
+</p>
+
+<p>
+GitHub:  
+<a href="https://github.com/Jibishaahh" target="_blank">
+View My GitHub Profile
+</a>
+</p>
+
+<button onclick="alert('Message Sent!')">Send Message</button>
+</section>
+
+<script>
+function toggleDark() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
